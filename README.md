@@ -4,7 +4,7 @@
 
 ## 📱 iPad 立即使用方式
 - **方式一（最推薦：免下載直接玩）**：在 iPad Safari 打開線上網址：<https://luncheungchong-cyber.github.io/kids-math-ipad/>，再點擊右上角／底部「**分享 ➔ 加入主畫面**」，即可像原生 iPad App 一樣全螢幕運行！
-- **方式二（下載離線檔）**：直接下載 [index.html](https://raw.githubusercontent.com/luncheungchong-cyber/kids-math-ipad/main/index.html) 或點擊倉庫「Code ➔ Download ZIP」，儲存至 iPad「檔案」App 點選即可離線開啟遊玩。
+- **方式二（下載離線檔）**：直接下載 [index.html](https://raw.githubusercontent.com/luncheungchong-cyber/kids-math-ipad/release-v1/index.html) 或點擊 [ZIP 壓縮檔下載](https://github.com/luncheungchong-cyber/kids-math-ipad/archive/refs/heads/release-v1.zip)，儲存至 iPad「檔案」App 點選即可離線開啟遊玩。
 
 ## ✨ 核心功能
 - **🖐️ 清晰手指幫手（3 款圖案切換）**：高對比清晰手掌（明顯區分舉起手指與摺起指節＋超大編號圓牌＋即時左手＋右手算式）、可愛恐龍爪手、1–10 數字手指卡。
