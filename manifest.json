@@ -1,0 +1,10 @@
+{
+  "name": "卡通數學小冒險 | Kids Math Adventure",
+  "short_name": "數學小冒險",
+  "description": "專為幼稚園至小學兒童設計的 iPad 廣東話／英文雙語數學互動小遊戲",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFF9EE",
+  "theme_color": "#FF8C42",
+  "orientation": "any"
+}
